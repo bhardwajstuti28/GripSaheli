@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — SheSafe</title>
+  <meta name="description" content="Get help with SheSafe — setup, permissions, emergency alerts, Safe Walk, and troubleshooting." />
+  <meta name="theme-color" content="#ff6b6f" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="assets/icon.png" alt="SheSafe icon" /> SheSafe</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="nav-cta" href="index.html#download">Download</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container page">
+    <p class="kicker">Help center</p>
+    <h1>SheSafe Support</h1>
+    <p class="updated">We're here to help you stay safe. Most questions are answered below — and you can always email us.</p>
+
+    <div class="contact-card">
+      <p>📧 <strong>Contact support</strong> — we typically reply within 1–2 business days.</p>
+      <p style="margin:0 0 4px; font-weight:700;">Stuti Bhardwaj</p>
+      <a href="mailto:stutibhardwaj2804@gmail.com?subject=SheSafe%20Support">stutibhardwaj2804@gmail.com</a>
+    </div>
+
+    <h2>Getting started</h2>
+    <details class="faq">
+      <summary>How do I set up SheSafe?</summary>
+      <p>Open the app, follow the short onboarding, then add your trusted contacts and grant the Location, Contacts, and Motion permissions when prompted. That's it — SheSafe is ready to protect you.</p>
+    </details>
+    <details class="faq">
+      <summary>Which permissions does SheSafe need, and why?</summary>
+      <p><strong>Location</strong> lets the app share where you are during an emergency and find nearby help. <strong>Contacts</strong> lets you pick trusted people to alert. <strong>Motion</strong> lets the app detect signs of distress through grip and movement. You can manage all permissions in your device's Settings → Privacy.</p>
+    </details>
+    <details class="faq">
+      <summary>How do I add or remove trusted contacts?</summary>
+      <p>Go to the Contacts area in the app and tap "Add from Contacts" to choose people from your address book. To remove someone, swipe or use the delete control on their entry. Built-in helplines like Women Helpline 181 and Women Police 1091 are included by default.</p>
+    </details>
+
+    <h2>Using safety features</h2>
+    <details class="faq">
+      <summary>How do I trigger an SOS?</summary>
+      <p>You can trigger an alert by tapping the SOS button, shaking your phone, pressing a volume button, or by letting SheSafe's grip detection start a check-in. A short countdown then lets you cancel false alarms. If you don't cancel, Messages opens pre-filled and you tap Send.</p>
+    </details>
+    <details class="faq">
+      <summary>What is Safe Walk?</summary>
+      <p>Safe Walk lets you set a destination and an expected arrival time before heading out. If you don't confirm you've arrived safely in time while SheSafe is open, it starts the SOS countdown and then prepares a message to your trusted contacts for you to send.</p>
+    </details>
+    <details class="faq">
+      <summary>What happens when an alert is sent?</summary>
+      <p>Messages opens with a help text and an Apple Maps link showing where you are, addressed to your trusted contacts. You tap Send, and it goes as an ordinary SMS or iMessage from your own number. SheSafe has no server and never sends anything for you. The alert does not reach the police or any emergency service.</p>
+    </details>
+    <details class="faq">
+      <summary>How does grip &amp; motion detection work?</summary>
+      <p>SheSafe analyses your phone's motion sensors on-device to recognise patterns associated with distress — like a tense grip or sudden, forceful movement. Because it relies on real motion, detection responds best on a physical device you're actually holding.</p>
+    </details>
+
+    <h2>Troubleshooting</h2>
+    <details class="faq">
+      <summary>My emergency message didn't send.</summary>
+      <p>Make sure you have at least one trusted contact added, that the app has Location and Contacts permission, and that your device has cellular or messaging service. SMS sending requires a real device with messaging enabled — it isn't available on the iOS Simulator.</p>
+    </details>
+    <details class="faq">
+      <summary>Detection isn't triggering.</summary>
+      <p>Confirm Motion permission is granted in Settings → Privacy → Motion &amp; Fitness. Detection depends on physical movement, so it won't activate without real device motion. You can always trigger SOS manually as a backup.</p>
+    </details>
+    <details class="faq">
+      <summary>How do I delete my data?</summary>
+      <p>Your contacts, saved places, and settings live only on your device. Remove them in-app, or uninstall SheSafe to erase all locally stored data. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+    </details>
+
+    <h2>Still need help?</h2>
+    <div class="contact-card">
+      <p>Email us with your device model and iOS version and we'll get back to you.</p>
+      <p style="margin:0 0 4px; font-weight:700;">Stuti Bhardwaj</p>
+      <a href="mailto:stutibhardwaj2804@gmail.com?subject=SheSafe%20Support">stutibhardwaj2804@gmail.com</a>
+    </div>
+
+    <div class="callout">
+      <p><strong>In a real emergency, call your local emergency number first.</strong> SheSafe is a personal-safety aid and does not replace professional emergency services.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <a class="brand" href="index.html"><img src="assets/icon.png" alt="SheSafe icon" /> SheSafe</a>
+        <div class="foot-links">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="mailto:stutibhardwaj2804@gmail.com">Contact</a>
+        </div>
+      </div>
+      <p class="foot-note">© <span id="year"></span> SheSafe. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

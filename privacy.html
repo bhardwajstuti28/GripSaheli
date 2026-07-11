@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SheSafe</title>
+  <meta name="description" content="SheSafe Privacy Policy — the app has no server, never uploads your contacts, and sends SOS alerts only to the trusted contacts you choose." />
+  <meta name="theme-color" content="#ff6b6f" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="assets/icon.png" alt="SheSafe icon" /> SheSafe</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a class="nav-cta" href="index.html#download">Download</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container page">
+    <p class="kicker">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 10 July 2026</p>
+
+    <p>Your safety and your privacy go hand in hand. This Privacy Policy explains what information the <strong>SheSafe</strong> mobile application ("SheSafe", "the app", "we", "us") accesses, how it is used, and the choices you have. By using SheSafe, you agree to the practices described below.</p>
+
+    <div class="callout">
+      <p><strong>The short version:</strong> SheSafe has no server and no user accounts. It collects nothing, uploads nothing, and shares nothing with anyone. Your emergency contacts, saved places and settings never leave your device. An SOS is an ordinary text message that <em>you</em> send from your own phone, to the trusted contacts you chose.</p>
+    </div>
+
+    <h2>1. We do not collect any data</h2>
+    <p>Apple defines "collecting" data as transmitting it off your device. SheSafe operates entirely on your device:</p>
+    <ul>
+      <li>There is <strong>no SheSafe server</strong>, no backend and no database. The app makes no network requests of its own.</li>
+      <li>There are <strong>no accounts and no logins</strong>. We never learn who you are.</li>
+      <li>There are <strong>no analytics, advertising, tracking or crash-reporting SDKs</strong> of any kind.</li>
+      <li>We do not sell, rent, or share your information, because we never receive it.</li>
+    </ul>
+    <p>The app's privacy manifest, included in every build, declares zero collected data types.</p>
+
+    <h2>2. Contacts</h2>
+    <p><strong>SheSafe does not have access to your contacts, and iOS never asks you to grant it.</strong></p>
+    <p>When you add a trusted contact, the app asks iOS to display the contact picker. That picker is drawn and run by iOS itself, outside SheSafe. The app cannot see your address book, cannot search it, and cannot read any entry you do not tap. iOS returns only the single person you select.</p>
+    <p>For that one person, SheSafe stores their <strong>name, the phone number you picked, and their contact photo</strong> — in the app's private storage on your device. You may save up to five contacts. Nothing about them is uploaded, backed up to us, or shared with anyone. Deleting a contact in the app, or deleting the app, removes this data.</p>
+
+    <h2>3. Location</h2>
+    <p>SheSafe requests <strong>"While Using the App"</strong> location access only. It never requests background or "Always" location, and it declares no location background mode. Your location is used to:</p>
+    <ul>
+      <li>place a map link inside the SOS message that you send;</li>
+      <li>find police stations and hospitals near you, and draw your position on the map;</li>
+      <li>follow your route during a Safe Walk while the app is open.</li>
+    </ul>
+    <p>Your coordinates are never transmitted to us. They leave your device only inside a message that you choose to send, and in the map searches described in section 6.</p>
+
+    <h2>4. Motion &amp; sensor data</h2>
+    <p>With your permission, SheSafe reads your device's motion sensors to detect a tense grip or a deliberate shake, so it can begin an SOS countdown. This analysis runs entirely on your device. Motion data is held in memory for a few seconds, is never written to disk, and is never transmitted anywhere.</p>
+
+    <h2>5. What the SOS feature actually does</h2>
+    <p>This is the most important section of this policy, so it is stated plainly.</p>
+    <ol>
+      <li>A grip, shake, volume-button press, SOS button, or an expired Safe Walk starts a countdown you can cancel.</li>
+      <li>If you do not cancel it, SheSafe opens Apple's <strong>Messages</strong> composer, pre-filled with a short help message and an Apple Maps link to where you are, addressed to the trusted contacts you added.</li>
+      <li><strong>You tap Send.</strong> The alert is an ordinary SMS or iMessage sent from your own phone number, through your carrier or Apple. SheSafe cannot send it for you, and it never sends anything silently.</li>
+    </ol>
+    <p>Recipients see the help message, the map link to your location at the moment you sent it, and your phone number — exactly as with any text message you send. The link shows a single position; it is not a live tracking feed.</p>
+
+    <div class="callout">
+      <p><strong>SheSafe is not connected to emergency services.</strong> An SOS does <strong>not</strong> reach the police, an ambulance, 100, 112, 108, 181, 1091, or any government or private emergency dispatcher. No emergency unit is dispatched. SheSafe has no relationship, integration or agreement with any emergency service. Alerts reach only the people you personally added to the app.</p>
+      <p>The Women Helpline (181) and Women Police (1091) numbers shown in the app are ordinary dial buttons that you press yourself, exactly like dialling them from the Phone app. SheSafe never calls or messages them on your behalf.</p>
+      <p><strong>In a life-threatening emergency, call your local emergency number directly.</strong> SheSafe is a personal-safety aid, not a replacement for professional emergency services.</p>
+    </div>
+
+    <h2>6. When information leaves your device</h2>
+    <p>Only in these two situations:</p>
+    <ul>
+      <li><strong>The message you send.</strong> When you tap Send in Messages, your help text and map link go to your chosen contacts over SMS or iMessage. This is your own transmission, handled by Apple and your mobile carrier under their policies, not ours.</li>
+      <li><strong>Maps and nearby search.</strong> Showing the map and finding nearby police stations and hospitals uses Apple's MapKit, an operating-system service. Those queries go to Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. SheSafe sends nothing to Apple beyond what MapKit needs to answer the search.</li>
+    </ul>
+
+    <h2>7. Third-party services</h2>
+    <p><strong>None.</strong> SheSafe bundles no third-party SDKs and contacts no third-party servers. The only external services involved are Apple's own operating-system features — Messages, MapKit and Core Location — which run on your device under Apple's policies.</p>
+
+    <h2>8. Data retention</h2>
+    <p>Your contacts, saved places and settings remain on your device until you delete them in the app or uninstall it. Uninstalling SheSafe removes all of them. We hold no copy, because we never received one, and there is nothing for you to request, export or ask us to erase.</p>
+
+    <h2>9. Your choices &amp; controls</h2>
+    <ul>
+      <li>Grant or revoke Location and Motion permissions at any time in <strong>Settings → Privacy &amp; Security</strong>. SheSafe requests no Contacts permission, so none appears there.</li>
+      <li>Add or remove trusted contacts and saved places at any time inside the app.</li>
+      <li>Turn individual SOS triggers (grip, shake, volume button) on or off in the app's Settings.</li>
+      <li>Uninstalling the app removes all locally stored data.</li>
+    </ul>
+
+    <h2>10. Children's privacy</h2>
+    <p>SheSafe is not directed at children under 13, and we do not knowingly collect personal information from them. As described above, we do not knowingly collect personal information from anyone.</p>
+
+    <h2>11. Security</h2>
+    <p>Because SheSafe stores your data only on your device and transmits none of it, your information is protected by iOS itself — app sandboxing, and the device encryption enabled by your passcode, Face ID or Touch ID. We hold no server-side copy that could be breached. Messages you send are protected in transit by Apple (iMessage is end-to-end encrypted) or by your carrier (SMS).</p>
+
+    <h2>12. Availability</h2>
+    <p>SheSafe is offered on the App Store in <strong>India</strong>. The helpline numbers built into the app (181 and 1091) are Indian national women's-safety helplines.</p>
+
+    <h2>13. Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above. Continued use of the app after changes take effect constitutes acceptance of the revised policy.</p>
+
+    <h2>14. Contact us</h2>
+    <div class="contact-card">
+      <p>Questions about this policy or your data? We're happy to help.</p>
+      <p style="margin:0 0 4px; font-weight:700;">Stuti Bhardwaj</p>
+      <a href="mailto:stutibhardwaj2804@gmail.com">stutibhardwaj2804@gmail.com</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <a class="brand" href="index.html"><img src="assets/icon.png" alt="SheSafe icon" /> SheSafe</a>
+        <div class="foot-links">
+          <a href="index.html">Home</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="mailto:stutibhardwaj2804@gmail.com">Contact</a>
+        </div>
+      </div>
+      <p class="foot-note">© <span id="year"></span> SheSafe. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
